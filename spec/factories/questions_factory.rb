@@ -32,5 +32,8 @@ FactoryGirl.define do
 
     factory :q_multifile, :class => "Rapidfire::Questions::MultiFile" do
     end
+
+    factory :q_information, :class => "Rapidfire::Questions::Information" do
+    end
   end
 end
